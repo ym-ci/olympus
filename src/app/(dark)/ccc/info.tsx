@@ -112,7 +112,7 @@ const Info = () => {
               </div>
             </div>
             {/* Registration Open */}
-            <Link href="https://forms.gle/WBoeA3RqyVEKtJx46" target="_blank" className="w-full md:w-auto">
+            <Link href="https://forms.gle/8MkE4XB1buenXYXs6" target="_blank" className="w-full md:w-auto">
               <Button size="lg" className="w-full md:w-auto bg-white text-indigo-950 hover:bg-slate-200 font-bold px-8 h-12 text-lg transition-transform hover:scale-105">
                 Register Now
               </Button>
