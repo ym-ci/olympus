@@ -21,10 +21,30 @@ export default function Sponsors() {
             Click a logo to learn more about our sponsors!
           </p>
         </div>
-        
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 mb-16">
-          {/* Polymaker */}
+
+        {/* Barry Cohen */}
+        {/* <div className="flex justify-center mb-16">
           <Link 
+            href="https://barrycohenhomes.com/" 
+            target="_blank" 
+            className="group flex flex-col items-center justify-center p-12 bg-gradient-to-br from-pink-500/10 to-purple-600/10 rounded-2xl border border-pink-500/30 hover:border-pink-500/60 transition-all duration-500 hover:shadow-2xl hover:shadow-pink-500/20"
+          >
+            <Image 
+              src="/assets/robotics/sponsors/barrycohen.png" 
+              alt="Oxford Learning" 
+              width={320} 
+              height={320} 
+              className="w-full max-w-lg group-hover:scale-105 transition-transform duration-500 mb-6" 
+            />
+            <p className="text-gray-400 text-md text-center">
+              Thank you to Barry Cohen for being our <span className="text-blue-400 hover:text-blue-300">top sponsor</span>!
+            </p>
+          </Link>
+        </div> */}
+        
+        <div className="flex flex-wrap justify-center gap-6 lg:gap-8 mb-16 max-w-5xl mx-auto">
+          {/* Polymaker */}
+          {/* <Link 
             href="https://polymaker.com/" 
             target="_blank" 
             className="group flex items-center justify-center p-8 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-blue-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-blue-500/10"
@@ -32,13 +52,44 @@ export default function Sponsors() {
             <div className="w-full max-w-sm group-hover:scale-105 transition-transform duration-500">
               <PolymakerLogo className="w-full h-auto" />
             </div>
+          </Link> */}
+
+          {/* Oxford Learning */}
+          <Link 
+            href="https://qr.oxfordlearning.com/p/S-McQ2ZPsH?utm_source=qrcode&utm_medium=link-list&utm_campaign=56983495" 
+            target="_blank" 
+            className="group flex items-center justify-center w-64 sm:w-72 h-44 p-6 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-purple-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-purple-500/10">
+            <Image 
+              src="/assets/robotics/sponsors/OxfordLearning.png" 
+              alt="Oxford Learning" 
+              width={320} 
+              height={320} 
+              className="w-full max-w-xs h-auto group-hover:scale-105 transition-transform duration-500" 
+            />
           </Link>
-          
+
+          {/* Kumon */}
+          <Link 
+            href="https://www.kumon.com/north-york-don-valley-village" 
+            target="_blank" 
+            className="group flex items-center justify-center w-64 sm:w-72 h-44 p-6 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-purple-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-purple-500/10"
+          >
+            <Image 
+              src="/assets/robotics/sponsors/Kumon_DonValleyVillage.png" 
+              alt="Kumon Don Valley Village" 
+              width={320} 
+              height={320} 
+              className="w-full max-w-xs h-auto group-hover:scale-105 transition-transform duration-500" 
+            />
+          </Link>
+        </div>
+
+        <div className="flex flex-wrap justify-center gap-4 lg:gap-6 mb-16 max-w-5xl mx-auto">
           {/* Spirit of Math */}
           <Link 
             href="https://spiritofmath.com/campus/don-mills/" 
             target="_blank" 
-            className="group flex items-center justify-center p-8 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-purple-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-purple-500/10"
+            className="group flex items-center justify-center w-36 sm:w-44 h-28 p-3 bg-gray-900/50 rounded-xl border border-gray-800 hover:border-purple-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-purple-500/10"
           >
             <Image 
               src="/assets/robotics/sponsors/spirit-of-math.png" 
@@ -49,24 +100,25 @@ export default function Sponsors() {
             />
           </Link>
 
-          {/* Oxford Learning */}
+          {/* metro */}
           <Link 
-            href="https://qr.oxfordlearning.com/p/S-McQ2ZPsH?utm_source=qrcode&utm_medium=link-list&utm_campaign=56983495" 
+            href="https://metro.ca/en/find-a-grocery/345" 
             target="_blank" 
-            className="group flex items-center justify-center p-8 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-purple-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-purple-500/10"
+            className="group flex items-center justify-center w-36 sm:w-44 h-28 p-3 bg-gray-900/50 rounded-xl border border-gray-800 hover:border-purple-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-purple-500/10"
           >
             <Image 
-              src="/assets/robotics/sponsors/OxfordLearning.png" 
-              alt="Oxford Learning" 
+              src="/assets/robotics/sponsors/Metro_YorkMills_logo.png" 
+              alt="Metro York Mills" 
               width={320} 
               height={320} 
               className="w-full max-w-xs h-auto group-hover:scale-105 transition-transform duration-500" 
             />
           </Link>
+
         </div>
         
         {/* Jukebox */}
-        <div className="flex justify-center">
+        {/* <div className="flex justify-center">
           <Link 
             href="https://www.jukeboxprint.com/custom-stickers" 
             target="_blank" 
@@ -79,7 +131,7 @@ export default function Sponsors() {
               Thank you to Jukebox for our <span className="text-blue-400 hover:text-blue-300">custom stickers</span>!
             </p>
           </Link>
-        </div>
+        </div> */}
 
         
         
