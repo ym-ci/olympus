@@ -22,9 +22,10 @@ export default function Sponsors() {
           </p>
         </div>
 
-        {/* Barry Cohen */}
-        {/* <div className="flex justify-center mb-16">
-          <Link 
+        {/* Platinum */}
+        <div className="flex justify-center mb-16">
+          {/* Barry Cohen */}
+          {/* <Link 
             href="https://barrycohenhomes.com/" 
             target="_blank" 
             className="group flex flex-col items-center justify-center p-12 bg-gradient-to-br from-pink-500/10 to-purple-600/10 rounded-2xl border border-pink-500/30 hover:border-pink-500/60 transition-all duration-500 hover:shadow-2xl hover:shadow-pink-500/20"
@@ -39,52 +40,77 @@ export default function Sponsors() {
             <p className="text-gray-400 text-md text-center">
               Thank you to Barry Cohen for being our <span className="text-blue-400 hover:text-blue-300">top sponsor</span>!
             </p>
-          </Link>
-        </div> */}
-        
-        <div className="flex flex-wrap justify-center gap-6 lg:gap-8 mb-16 max-w-5xl mx-auto">
-          {/* Polymaker */}
-          {/* <Link 
-            href="https://polymaker.com/" 
-            target="_blank" 
-            className="group flex items-center justify-center p-8 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-blue-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-blue-500/10"
-          >
-            <div className="w-full max-w-sm group-hover:scale-105 transition-transform duration-500">
-              <PolymakerLogo className="w-full h-auto" />
-            </div>
           </Link> */}
-
-          {/* Oxford Learning */}
+        </div>
+        
+        {/* Diamond */}
+        <div className="flex flex-wrap justify-center gap-6 lg:gap-8 mb-16">
+          {/* Major League Sportsplex */}
           <Link 
-            href="https://qr.oxfordlearning.com/p/S-McQ2ZPsH?utm_source=qrcode&utm_medium=link-list&utm_campaign=56983495" 
+            href="https://mlsarena.com/" 
             target="_blank" 
-            className="group flex items-center justify-center w-64 sm:w-72 h-44 p-6 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-purple-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-purple-500/10">
+            className="group flex items-center justify-center w-[290px] h-[180px] max-w-full p-6 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-blue-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-blue-500/10"
+          >
             <Image 
-              src="/assets/robotics/sponsors/OxfordLearning.png" 
-              alt="Oxford Learning" 
+              src="/assets/robotics/sponsors/major_league_sportsplex.png" 
+              alt="Major League Sportsplex" 
               width={320} 
               height={320} 
-              className="w-full max-w-xs h-auto group-hover:scale-105 transition-transform duration-500" 
+              className="flex items-center justify-center w-full h-full group-hover:scale-105 transition-transform duration-500"
             />
           </Link>
 
+          {/* Netco Digital Services */}
+          <Link 
+            href="https://hodlservices.ca/" 
+            target="_blank" 
+            className="group flex items-center justify-center w-[290px] h-[180px] max-w-full p-6 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-blue-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-blue-500/10"
+          >
+            <Image 
+              src="/assets/robotics/sponsors/HODL_Trademarked.png" 
+              alt="HODL Digital Services" 
+              width={320} 
+              height={320} 
+              className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
+            />
+          </Link>
+        </div>
+
+        {/* Gold */}
+        <div className="flex flex-wrap justify-center gap-6 lg:gap-8 mb-16 mx-auto">
           {/* Kumon */}
           <Link 
             href="https://www.kumon.com/north-york-don-valley-village" 
             target="_blank" 
-            className="group flex items-center justify-center w-64 sm:w-72 h-44 p-6 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-purple-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-purple-500/10"
+            className="group flex items-center justify-center w-[240px] p-4 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-blue-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-blue-500/10"
           >
             <Image 
               src="/assets/robotics/sponsors/Kumon_DonValleyVillage.png" 
               alt="Kumon Don Valley Village" 
               width={320} 
               height={320} 
-              className="w-full max-w-xs h-auto group-hover:scale-105 transition-transform duration-500" 
+              className="w-full group-hover:scale-105 transition-transform duration-500"
             />
           </Link>
         </div>
 
+        {/* Bronze */}
         <div className="flex flex-wrap justify-center gap-4 lg:gap-6 mb-16 max-w-5xl mx-auto">
+          {/* Oxford Learning */}
+          <Link 
+            href="https://qr.oxfordlearning.com/p/S-McQ2ZPsH?utm_source=qrcode&utm_medium=link-list&utm_campaign=56983495" 
+            target="_blank" 
+            className="group flex items-center justify-center w-[240px] p-4 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-blue-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-blue-500/10"
+          >
+            <Image 
+              src="/assets/robotics/sponsors/OxfordLearning.png" 
+              alt="Oxford Learning" 
+              width={320} 
+              height={320} 
+              className="w-full group-hover:scale-105 transition-transform duration-500"
+            />
+          </Link>
+
           {/* Spirit of Math */}
           <Link 
             href="https://spiritofmath.com/campus/don-mills/" 
