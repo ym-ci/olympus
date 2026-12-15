@@ -62,13 +62,13 @@ export default function Sponsors() {
 
           {/* Netco Digital Services */}
           <Link 
-            href="https://hodlservices.ca/" 
+            href="https://netcoservices.net/" 
             target="_blank" 
             className="group flex items-center justify-center w-[290px] h-[180px] max-w-full p-6 bg-gray-900/50 rounded-2xl border border-gray-800 hover:border-blue-500/50 transition-all duration-500 hover:bg-gray-800/50 hover:shadow-2xl hover:shadow-blue-500/10"
           >
             <Image 
-              src="/assets/robotics/sponsors/HODL_Trademarked.png" 
-              alt="HODL Digital Services" 
+              src="/assets/robotics/sponsors/netco_logo.png" 
+              alt="Netco Digital Services" 
               width={320} 
               height={320} 
               className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
